@@ -9,6 +9,7 @@ abstract: >-
 authors:
   - family-names: Sosnovshchenko
     given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
 repository-code: https://github.com/alexsosn/OpenGreek-TF
 license: MIT
 keywords:

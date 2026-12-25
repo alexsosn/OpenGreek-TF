@@ -646,10 +646,10 @@ def _audit_catalog(source: Path) -> dict[str, Any]:
             rows = 0
             for row in reader:
                 rows += 1
-                for field in vocab_fields:
-                    value = row.get(field)
+                for vocab_field in vocab_fields:
+                    value = row.get(vocab_field)
                     if value:
-                        vocabularies[field].add(value)
+                        vocabularies[vocab_field].add(value)
     except (OSError, UnicodeError, csv.Error) as exc:
         raise AuditError(f"invalid catalog TSV: {path}") from exc
 
